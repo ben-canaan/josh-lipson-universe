@@ -29,7 +29,7 @@ const About = () => {
             </p>
 
             <p className="font-body">
-              I completed my doctoral training in clinical psychology at Columbia's Spirituality Mind Body Institute, and a postdoctoral fellowship at the Emory Center for Psychedelics and Spirituality. After eight years in universities, I now work on my own terms, from New York. I also serve on the Board of Advisors for the Psychedelic Yoga Research Collective.
+              I completed my doctoral training in clinical psychology at Columbia's Spirituality Mind Body Institute, and a postdoctoral fellowship at the Emory Center for Psychedelics and Spirituality. I'm now an Adjunct Assistant Professor of Psychiatry and Behavioral Sciences at Emory University School of Medicine. After eight years as a full-time academic, I work on my own terms, from New York. I also serve on the Board of Advisors for the Psychedelic Yoga Research Collective.
             </p>
 
             <p className="font-body">

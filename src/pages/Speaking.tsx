@@ -51,7 +51,7 @@ const Speaking = () => {
               Short Bio
             </h2>
             <p className="text-foreground/85 font-body leading-relaxed max-w-2xl">
-              Josh Lipson, PhD, is a psychologist, historian, and poet. He completed his doctoral training in clinical psychology at Columbia's Spirituality Mind Body Institute and a postdoctoral fellowship at the Emory Center for Psychedelics and Spirituality. He is co-founder of the Jewish Genetic Discovery Foundation, writes the Substack <span className="italic">Whit·manic</span>, and is editing <span className="italic">Trippers and Askers</span>, an anthology of world spiritual classics for the psychedelic experience. He lives in New York.
+              Josh Lipson, PhD, is a psychologist, historian, and poet. He completed his doctoral training in clinical psychology at Columbia's Spirituality Mind Body Institute and a postdoctoral fellowship at the Emory Center for Psychedelics and Spirituality, and is an Adjunct Assistant Professor of Psychiatry and Behavioral Sciences at Emory University School of Medicine. He is co-founder of the Jewish Genetic Discovery Foundation, writes the Substack <span className="italic">Whit·manic</span>, and is editing <span className="italic">Trippers and Askers</span>, an anthology of world spiritual classics for the psychedelic experience. He lives in New York.
             </p>
           </section>
 
